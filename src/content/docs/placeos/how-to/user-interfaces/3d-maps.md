@@ -122,6 +122,7 @@ Common misspellings of "furniture" and "signage" are also recognised. A name wit
 - A filled shape that covers more than 40% of the map is the floor.
 - A small solid mark drawn on top of a desk or other furniture is a label or icon.
 - A see-through area drawn over furniture and larger than it is a bookable space, even with no room ID.
+- A see-through area with a label or icon on it stays on the floor, even in a layer named for labels. So does an outline drawn around that area. This keeps the floor of a lift flat while its icon stands upright.
 - All `<text>` elements are labels.
 - If no layer is named as walls, the lines that are clearly thicker than the rest are taken as walls.
 
