@@ -47,17 +47,19 @@ Everything on the map has a type. The type decides how it is drawn in 3D.
 
 | Type | In 3D | Starting height |
 | --- | --- | --- |
-| Wall | A solid wall | 1.2 m |
-| Glass wall | A see-through wall | 1.2 m |
-| Low wall | A partition or divider | 0.6 m |
-| Desk or table | A raised block. Its booking colour shows on top | 0.74 m |
-| Seating | A raised block | 0.45 m |
-| Furniture | A raised block | 0.5 m |
+| Wall | A solid wall | 0.3 m |
+| Glass wall | A see-through wall | 0.3 m |
+| Low wall | A partition or divider | 0.2 m |
+| Desk or table | A raised block in its booking colour | 0.4 m |
+| Seating | A raised block | 0.25 m |
+| Furniture | A raised block | 0.3 m |
 | Bookable space | The coloured area of a room, drawn on the floor of the room | On the floor |
 | Label or icon | Stands upright and turns to face the viewer, so it stays readable | On the floor |
 | Flat | Part of the floor | On the floor |
 
-Walls start at 1.2 m and not at their real height. Real walls are about 2.7 m high, and at that height they hide the rooms behind them when the map is tilted.
+Everything starts low and not at its real height. Real walls are about 2.7 m high, and at that height they hide the rooms behind them when the map is tilted. Low walls and furniture keep the floor easy to read.
+
+The 3D view also softens the colours of the drawing. The floor is drawn paler, and walls, seating and furniture are lightened, so the booking colours stand out. Desks keep their colour, because it shows their booking status.
 
 ### Change what something is
 
@@ -157,7 +159,9 @@ On a map that has a 3D view, the map controls show a **3D** button. This is the 
 
 With a mouse, drag to move the map, scroll to zoom, and right-drag to turn or tilt it. On a touch screen, drag with one finger to move the map, and use two fingers to zoom and turn it.
 
-Booking colours, tooltips and selection work the same in 3D as in 2D. A desk shows its status colour on its top, and a room shows its status colour on its floor.
+Booking colours, tooltips and selection work the same in 3D as in 2D. A desk is drawn in its status colour, and a room shows its status colour on its floor. Something you can click or tap to book gets an outline when the pointer is over it.
+
+Where labels would sit on top of each other, the smaller one is hidden. It shows again when you zoom in.
 
 The choice of 2D or 3D, and of the isometric lock, is remembered in the browser. A map opens in 2D for a person who has not chosen 3D. A level with no 3D view always opens in 2D and shows no 3D button, and the choice returns on the next level that has one.
 
@@ -192,10 +196,10 @@ A type set on a group applies to everything in the group, unless something insid
 
 ```xml
 <svg viewBox="0 0 1600 600" data-3d-unit="50.4">
-    <g id="walls" data-3d-kind="wall" data-3d-height="1.2">
+    <g id="walls" data-3d-kind="wall" data-3d-height="0.3">
         <path d="..." />
     </g>
-    <rect id="table-01.001" data-3d-kind="desk" data-3d-height="0.74" ... />
+    <rect id="table-01.001" data-3d-kind="desk" data-3d-height="0.4" ... />
     <rect id="area-1.03-status" data-3d-kind="space" data-3d-height="0" ... />
 </svg>
 ```
