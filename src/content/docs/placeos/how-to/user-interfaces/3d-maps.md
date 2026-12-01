@@ -151,7 +151,7 @@ On a map that has a 3D view, the map controls show a **3D** button. This is the 
 
 ![The map controls in 3D](assets/3d-maps/workplace-3d.jpg)
 
-- **3D / 2D** switches the view. The first switch to 3D downloads the 3D viewer, which takes a moment.
+- **3D / 2D** switches the view. The first switch to 3D downloads the 3D viewer, which takes a moment. The switch is animated: the flat map tilts and its walls and furniture rise, so you can follow a place from one view to the other. On a device set to reduce motion, the view changes at once.
 - **Rotate left** and **Rotate right** turn the map.
 - **Lock to isometric view** fixes the tilt and removes perspective, which gives a clean, even view of the floor. While it is locked you can still move, zoom and turn the map. The rotate buttons turn it from corner to corner, and the map turns about its middle.
 - **Zoom in**, **Zoom out** and **Reset** work as they do in 2D.
