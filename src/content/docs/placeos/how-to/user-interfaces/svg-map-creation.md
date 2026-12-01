@@ -154,3 +154,7 @@ Ensure the following is correct:
 * [ ] Name layers
 * [ ] Save As (Always)
 * [ ] Once complete, check room IDs for no duplicates
+
+### Next Step - Add a 3D View
+
+Once the map is on a level in PlaceOS, you can give it a 3D view that people can switch to. PlaceOS works most of it out from the layer names in this guide, so keep walls, furniture, room statuses and signage in their own named layers. See [3D Map View](../3d-maps).
