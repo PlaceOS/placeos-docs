@@ -48,4 +48,4 @@ Details on how [Azure handles OAuth2](https://docs.microsoft.com/en-us/graph/aut
 
 Once you have completed the above steps, you will also need to create a StaffAPI Record for your domain.
 
-To create the Staff API Record follow [these instructions on configuring Staff API.](../../backoffice/configure-staff-api)
+To create the Staff API Record follow [these instructions on configuring Staff API.](/placeos/how-to/backoffice/configure-staff-api/)

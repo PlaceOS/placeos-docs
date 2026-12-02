@@ -9,7 +9,7 @@ The PlaceOS Platform can federate authentication into:
 - Auth0
 
 ## Microsoft 365
-Follow this guide to get started: [Configure PlaceOS for 365](../../../placeos/how-to/configure-placeos-for-microsoft-365/user-authentication/)
+Follow this guide to get started: [Configure PlaceOS for 365](/placeos/how-to/configure-placeos-for-microsoft-365/user-authentication/create-microsoft-azure-app-registration/)
 
 Alternatively, the [One-Click Azure Integration](../../../placeos/how-to/configure-placeos-for-microsoft-365/one-click-azure-integration) completes this setup automatically. If you use it, you do not need to send us the information below.
 
@@ -19,7 +19,7 @@ Once complete, we will require the following information to complete the integra
 - Secret Value
 
 ## Google Workspace
-[Follow the instructions for configuring Google Workspace for PlaceOS.](/how-to/configure-placeos-for-google-workspace/)
+[Follow the instructions for configuring Google Workspace for PlaceOS.](/placeos/how-to/configure-placeos-for-google-workspace/user-authentication/create-google-cloud-oauth2-client-app/)
 
 Once complete, we will require the following information to complete the integration:
 - Domain

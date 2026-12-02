@@ -15,7 +15,7 @@ The Mobile Device Management platform will provide some added benefits of passin
 
 Configuring the App requires three key pieces of information:
 
-- PlaceOS API Key: [Click here to learn how to generate an API Key.](../authentication/x-api-keys)
+- PlaceOS API Key: [Click here to learn how to generate an API Key.](/placeos/how-to/authentication/x-api-keys/)
 - Your PlaceOS URL.
 - A Room Booking System configured.
 
@@ -45,8 +45,6 @@ The booking panel app is designed to support custom configuration that can be de
 For this to work, you must use the correct keys in your configuration schema and submit the required information.
 
 Once the data is received by the device, they will display the custom configuration and ask for the data to be validated. Once this is complete, you can set the appropriate Room System on the device.
-
-<figure><img src="../../.gitbook/assets/WhatsApp Image 2022-11-30 at 01.48.00.jpeg" alt=""><figcaption></figcaption></figure>
 
 ### Dictionary
 

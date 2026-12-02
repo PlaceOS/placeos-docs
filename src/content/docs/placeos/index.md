@@ -20,8 +20,8 @@ Welcome to the PlaceOS documentation! This comprehensive guide covers everything
 
 - [System Requirements](/placeos/reference/system-requirements)
 - [API Reference](/placeos/reference/api)
-- [Driver Documentation](/placeos/reference/drivers)
-- [Security & Compliance](/placeos/reference/security-compliance)
+- [Driver Documentation](/placeos/reference/#driver-documentation)
+- [Security & Compliance](/placeos/reference/#security--compliance)
 
 ---
 

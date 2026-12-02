@@ -6,7 +6,7 @@ title: 365 Room Resources on Azure B2C
 
 As Azure B2C does not explicitly provide us access to end user calendars, or a tenant for room resources you may optionally configure a 365 Tenant to be used for room booking/reservations.
 
-To configure PlaceOS for integration with 365 Calendars, [follow the existing instructions for integrating PlaceOS with 365](../../configure-placeos-for-microsoft-365/calendar-access/).
+To configure PlaceOS for integration with 365 Calendars, [follow the existing instructions for integrating PlaceOS with 365](/placeos/how-to/configure-placeos-for-microsoft-365/calendar-access/azure-app-registration/).
 
 {% hint style="info" %}
 Access Control Restrictions are NOT required for 365 Room Resources when using Azure B2C - this steps in the Configuring PlaceOS for Calendar Access on Microsoft 365 may be skipped.
