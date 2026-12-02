@@ -9,7 +9,7 @@ Welcome to the PlaceOS Workmate documentation! Workmate is our comprehensive emp
 
 ## Getting Started
 
-- **[Overview](/workmate/overview/)** - Understanding Workmate architecture and features
+- **[Onboarding](/workmate/onboarding/01-checklist/)** - What we need from you to set up Workmate
 - **[Mobile App](/workmate/mobile-app/)** - Guides for using our native iOS and Android Workmate App
 - **[Web App](/workmate/web-app/)** - Guides for using our web-based Workplace App
 - **[Concierge](/workmate/concierge/)** - Administrative configuration and management

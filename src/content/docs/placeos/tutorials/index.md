@@ -17,7 +17,7 @@ Learn to build custom drivers and backend integrations:
 - [Failure Domains](backend/failure-domains) - Understanding and handling failure domains
 - [Room Booking Import](backend/room-booking-import) - Import room booking data
 - [Testing Internal Builds](backend/testing-internal-builds) - Test and validate internal builds
-- [Write a Driver](backend/write-a-driver/) - Complete guide to driver development
+- [Write a Driver](backend/write-a-driver/write-a-driver) - Complete guide to driver development
 - [Testing Drivers](backend/write-a-driver/testing-drivers) - Best practices for testing drivers
 
 ### Backoffice Configuration
@@ -31,5 +31,8 @@ Real-world configuration scenarios and integrations:
 - [Desk Booking](common-configurations/desk-booking) - Set up desk booking functionality
 - [Elevated Privileges](common-configurations/elevated-privileges) - Configure elevated access
 - [Locker Booking](common-configurations/locker-booking) - Set up locker booking system
-- [Sensor Data Collection](common-configurations/sensor-data-collection/) - Collect and process sensor data
+- Sensor Data Collection - Collect and process sensor data
+  - [Configure Kontakt.io](common-configurations/sensor-data-collection/configure-kontakt-io)
+  - [Configure Cisco DNA Spaces](common-configurations/sensor-data-collection/configuring-dna-spaces)
+  - [Configure Meraki](common-configurations/sensor-data-collection/configuring-meraki)
 - [Webex Instant Connect](common-configurations/webex-instant-connect) - Integrate Webex connectivity

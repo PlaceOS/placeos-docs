@@ -47,5 +47,5 @@ The [One-Click Azure Integration](/placeos/how-to/configure-placeos-for-microsof
 15. Securely send the Azure App Registration Tenant ID, Client ID, and Client Secret Value (from steps 5-7) to the PlaceOS Administrator who will be configuring the single-sign-on authentication integration.
 
 {% hint style="success" %}
-For more detailed information about the permissions required by PlaceOS, please reference the [Microsoft Azure Permissions Table.](../../../reference/microsoft-azure-permissions)
+For more detailed information about the permissions required by PlaceOS, please reference the [Microsoft Azure Permissions Table.](/placeos/reference/microsoft-azure-permissions/)
 {% endhint %}

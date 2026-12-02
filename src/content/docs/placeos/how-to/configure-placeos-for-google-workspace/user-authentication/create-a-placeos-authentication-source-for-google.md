@@ -5,7 +5,7 @@ title: "Create a PlaceOS Authentication Source for Google"
 # Create a PlaceOS Authentication Source for Google
 
 {% hint style="success" %}
-To complete this step, ensure you have already followed the [steps to add a domain to PlaceOS.](../../backoffice/add-domain)
+To complete this step, ensure you have already followed the [steps to add a domain to PlaceOS.](/placeos/how-to/backoffice/add-domain/)
 {% endhint %}
 
 {% hint style="success" %}

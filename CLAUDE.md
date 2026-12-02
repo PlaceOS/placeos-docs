@@ -90,7 +90,7 @@ sort: alphabetical
 - **No README.md files**: Use index.md instead
 - **Markdown files**: Standard .md or .mdx for enhanced content
 - **Images**: Place in `/public/` directory, reference with absolute paths
-- **Internal links**: Use relative paths between documentation pages
+- **Internal links**: Use absolute paths from the site root, e.g. `/placeos/how-to/backoffice/add-domain/`. Every page is served as a folder (`page.md` becomes `/page/`), so a relative link in a non-index page resolves one level deeper than the file sits
 - **_meta.yml files**: Optional metadata for directory customization
 
 ## Deployment

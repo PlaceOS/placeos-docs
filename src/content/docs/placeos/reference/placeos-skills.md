@@ -24,9 +24,9 @@ All interaction is via Backoffice and encompasses effort to structure, integrate
 
 **PlaceOS Specific Knowledge**
 
-* Core platform concepts - [drivers](../overview/key-concepts/drivers), [modules](../overview/key-concepts/modules), [zones](../overview/key-concepts/zones), [systems](../overview/key-concepts/systems)
+* Core platform concepts - [drivers](/placeos/overview/key-concepts/drivers/), [modules](/placeos/overview/key-concepts/modules/), [zones](/placeos/overview/key-concepts/zones/), [systems](/placeos/overview/key-concepts/systems/)
 * Backoffice User Interface and how to configure the above concepts
-* [Triggers](../overview/key-concepts/triggers)
+* [Triggers](/placeos/overview/key-concepts/triggers/)
 * Driver monitoring - comfort with and ability to watch a driver and debug connectivity or configuration issues
 
 ### Platform Deployment and Infrastructure
@@ -51,7 +51,7 @@ Deployment and provisioning of infrastructure for a PlaceOS instance within a cl
 
 ### Driver Development
 
-Further information can on driver development is in the [driver development tutorial](../tutorials/backend/write-a-driver/).
+Further information can on driver development is in the [driver development tutorial](/placeos/tutorials/backend/write-a-driver/write-a-driver/).
 
 **External knowledge:**
 
@@ -60,18 +60,18 @@ Further information can on driver development is in the [driver development tuto
 
 **PlaceOS Specific Knowledge:**
 
-* Core platform concepts - [drivers](../overview/key-concepts/drivers), [modules](../overview/key-concepts/modules), [zones](../overview/key-concepts/zones), [systems](../overview/key-concepts/systems)
+* Core platform concepts - [drivers](/placeos/overview/key-concepts/drivers/), [modules](/placeos/overview/key-concepts/modules/), [zones](/placeos/overview/key-concepts/zones/), [systems](/placeos/overview/key-concepts/systems/)
 * Driver monitoring - comfort with and ability to watch a driver and debug connectivity or configuration issues
 
 ### Interface Development
 
 #### Mobile Application Development
 
-No PlaceOS specific tooling exists in this space, the platform does expose a [RESTful API](api/) and WebSocket endpoint for usage within native apps.
+No PlaceOS specific tooling exists in this space, the platform does expose a [RESTful API](/placeos/reference/api/) and WebSocket endpoint for usage within native apps.
 
 #### Browser-based Application Development
 
-For more information on development and tooling see the [TypeScript overview](../overview/languages/typescript).
+For more information on development and tooling see the [TypeScript overview](/placeos/overview/languages/typescript/).
 
 **External knowledge:**
 

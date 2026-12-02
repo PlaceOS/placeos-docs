@@ -16,7 +16,7 @@ Crystal is a programming language with the following goals:
 
 Security: we can distribute a single static binary in a docker container, there is little chance of exploit.
 
-Speed: the binaries are fast, see [Spider-Gazelle](#spider-gazelle).
+Speed: the binaries are fast, see [Spider-Gazelle](https://github.com/spider-gazelle/spider-gazelle).
 
 Developer happiness: all the benefits of Go Lang with the elegance of Ruby.
 

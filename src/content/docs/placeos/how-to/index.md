@@ -12,7 +12,7 @@ This section contains detailed guides for configuring and using various aspects 
 - [Configure OAuth2 SSO](authentication/configure-oauth2-sso)
 - [Configure SAML](authentication/configure-saml)
 - [X-API Keys](authentication/x-api-keys)
-- [Azure B2C Configuration](authentication/azure-b2c/)
+- [Azure B2C Configuration](authentication/azure-b2c/configure-placeos-for-azure-b2c)
 
 ## Backoffice
 - [Add Domain](backoffice/add-domain)
@@ -51,10 +51,10 @@ This section contains detailed guides for configuring and using various aspects 
 - [Native Booking Panel App](user-interfaces/native-booking-panel-app)
 - [Panel Login](user-interfaces/panel-login)
 - [SVG Map Creation](user-interfaces/svg-map-creation)
-- [Workplace App](user-interfaces/workplace-app/)
+- [Workplace App: Enabling Catering](user-interfaces/workplace-app/enabling-catering)
 
 ## Platform Integrations
-- [Configure PlaceOS for Google Workspace](configure-placeos-for-google-workspace/)
-- [Configure PlaceOS for Microsoft 365](configure-placeos-for-microsoft-365/)
+- [Configure PlaceOS for Google Workspace](configure-placeos-for-google-workspace/google-configuration/create-google-cloud-project-and-enable-api)
+- [Configure PlaceOS for Microsoft 365](configure-placeos-for-microsoft-365/one-click-azure-integration)
 - [Configure PlaceOS for Microsoft 365 Delegated](/placeos/how-to/configure-placeos-for-microsoft-365-delegated/concierge-access)
 - [One-Click Azure Integration](/placeos/how-to/configure-placeos-for-microsoft-365/one-click-azure-integration)

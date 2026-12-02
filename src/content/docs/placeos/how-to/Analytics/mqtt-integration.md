@@ -22,12 +22,12 @@ placeos/<org>/state/<bld>/<lvl>/<area>/<sys>/<drv>/<mod>/<idx>/<state>
 In this structure, each section is a unique identifying tag to represent part of the system.
 
 * `<org>`: Organization ID
-* `<bld>`: [Building](../../overview/key-concepts/zones) ID
-* `<lvl>`: [Level](../../overview/key-concepts/zones) ID
-* `<area>`: [Area](../../overview/key-concepts/zones) ID
-* `<sys>`: [System](../../overview/key-concepts/systems) ID
-* `<drv>`: [Driver](../../overview/key-concepts/drivers) ID
-* `<mod>`: [Module](../../overview/key-concepts/modules) ID
+* `<bld>`: [Building](/placeos/overview/key-concepts/zones/) ID
+* `<lvl>`: [Level](/placeos/overview/key-concepts/zones/) ID
+* `<area>`: [Area](/placeos/overview/key-concepts/zones/) ID
+* `<sys>`: [System](/placeos/overview/key-concepts/systems/) ID
+* `<drv>`: [Driver](/placeos/overview/key-concepts/drivers/) ID
+* `<mod>`: [Module](/placeos/overview/key-concepts/modules/) ID
 * `<idx>`: Module Index
 * `<state>`: State Key
 

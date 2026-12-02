@@ -13,4 +13,4 @@ If Desk and Room Booking will be included, the following information will be req
 
 This information will be uploaded initially but may be edited in the Portal as required.
 
-[You can use this template to get started.](onboarding.xlsx)
+[You can use this template to get started.](/workmate/onboarding.xlsx)

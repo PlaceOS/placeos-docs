@@ -109,7 +109,7 @@ src/content/docs/
 ### Content
 - ✅ **No README.md files** - Use index.md instead
 - ✅ **Replace broken images** with `<!-- TODO: Add screenshot -->`
-- ✅ **Link to related content** using relative paths
+- ✅ **Link to related content** using absolute paths from the site root (`/placeos/...`, `/workmate/...`, `/signage/...`)
 
 ## Examples
 
