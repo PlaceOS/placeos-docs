@@ -19,6 +19,7 @@ You convert a map once, in Concierge. PlaceOS works out most of the 3D view from
 
 - The level needs an SVG map. See [SVG Map Creation](../svg-map-creation) for how to draw one.
 - You need access to **Map Management** in Concierge.
+- Converting to 3D must be turned on. It is on unless the Concierge setting `maps.disable_3d_conversion` is set for your organisation or building. When it is set, Map Management has no **Convert to 3D** button. Maps that already have a 3D view keep it.
 - The 3D view needs a browser with WebGL. On a device that cannot draw 3D, the map stays in 2D.
 - A map with no 3D view works as it always has. Nothing changes for a level until you convert its map.
 
